@@ -14,6 +14,7 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 >`:$ bowtie2-build  NC_000911.1.fasta  Synechocystis`
 
+output files generated: `Synechocystis.1.bt2, Synechocystis.2.bt2. Synechocystis.3.bt2, Synechocystis.4.bt2. Synechocystis.rev.1.bt2, Synechocystis.rev.2.bt2. `
 					
 ### Genome alignment:
 >`:$ Bowtie2  -x  basename_genome_index   -U  sequence_reads.fastQ  -S  alignment_file.sam`
