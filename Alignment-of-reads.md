@@ -12,7 +12,7 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 ### in our case:
 
->_:$ bowtie2-build  NC_009911.1.fasta  Synechocystis_
+>_:$ bowtie2-build  NC_000911.1.fasta  Synechocystis_
 
 					
 ### Genome alignment:
