@@ -1,0 +1,16 @@
+## Bioinformatic for ChIP-seq analysis
+
+Welcome to the NtcA bio-protocols tutorial.Use this page to navigate your way through all exercises. This is the wiki version of a publicated tutorial bio-protocol journal. If you find the materials here or in that paper useful, please cite the following:
+
+_Joaquín Giner-Lamia*, Miguel Hernández-Prieto, M.E. Futschik_. "ChIP-seq Experiment and Data Analysis in the Cyanobacterium Synechocystis sp. PCC 6803". 2018. bio-protocols*To whom correspondence should be addressed: jginer[AT]cnb.csic.es. 
+
+
+The data deposited in this project comes from a series of ChIP-seq experiments performed to the aims of analyse the regulon of NtcA in conditions of low and high avilability of nitrogen. The analysis of these data can be found at:
+
+[_Joaquin Giner-Lamia et al._, Identification of the direct regulon of NtcA during early acclimation to nitrogen starvation in the cyanobacterium Synechocystis sp. PCC 6803. 2017. Nucleic Acids Res.](https://academic.oup.com/nar/article/45/20/11800/4316095?searchresult=1)
+
+
+## Table of Contents
+
+I. introduction
+II. 
