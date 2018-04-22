@@ -33,8 +33,8 @@ Finally, the index files can be generated using samtools index
 
 ### indexing BAM files:
 
->`:$ samtools view  N_Input_sorted.bam`
+>`:$ samtools index  N_Input_sorted.bam`
 
->`:$ samtools view  N_ChIP_sorted.bam`
+>`:$ samtools index  N_ChIP_sorted.bam`
 
 Note: samtools index will generates .bai files that have to be in the same path of sorted bam files. Otherwise programs like Bamcoverage or IGV will can not load the sorted bam files.
