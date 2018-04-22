@@ -4,17 +4,16 @@ Bam files are still large files and could demand high amount of memory the inspe
 
 ### An example of Bamcoverage usage:
 
->_:$ bamCoverage -b alignment_file.bam -o coverage_file.bw 			
-	-normalizeUsing_
+>`:$ bamCoverage -b alignment_file.bam -o coverage_file.bw --normalizeUsing`			
+	
 
-* -b alignment_file.bam: BAM file to process (sorted)_
-* -o coverage_file.bw: ouput file in bigWig format._
-* -normalizeUsing: It is possible to normalize the number of reads per bin using four different methods; CPM= Counts Per Million mapper reads, BPM= Bin Per Million mapped reads, RPGC = reads per genomic content and RPKM = Reads Per Kilobase per Million mapped reads.
+* `-b alignment_file.bam:` BAM file to process (sorted)_
+* `-o coverage_file.bw:` ouput file in bigWig format._
+* `-normalizeUsing:` It is possible to normalize the number of reads per bin using four different methods; CPM= Counts Per Million mapper reads, BPM= Bin Per Million mapped reads, RPGC = reads per genomic content and RPKM = Reads Per Kilobase per Million mapped reads.
 
 ### Command line to normalize our ChIP-seq data using RPKM method:
 
->_:$ bamCoverage -b N_Input_sorted.bam -o N_Input.bw 			
-	-normalizeUsingRPKM_
+>`:$ bamCoverage -b N_Input_sorted.bam -o N_Input.bw --normalizeUsingRPKM`			
 
->_:$ bamCoverage -b N_ChIP_sorted.bam -o N_ChIP.bw 			
-	-normalizeUsingRPKM_
+
+>`:$ bamCoverage -b N_ChIP_sorted.bam -o N_ChIP.bw -normalizeUsingRPKM`
