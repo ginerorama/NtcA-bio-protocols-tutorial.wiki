@@ -1,6 +1,6 @@
 [Home](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki)  
 [Introduction](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Introduction)  
-[Software and S. requirements](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Software)  
+[Software and S. requirements](https://github.com/ginerorama/NtcA-bio-protocols-tutorial/wiki/Software-and-system-requirements)  
 [Quality control](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Quality-control)    
 [SAM to BAM](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/SAM-to-BAM)     
 [BigWig Files](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Creating-BigWig-files)  
