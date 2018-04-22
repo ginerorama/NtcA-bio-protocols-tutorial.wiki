@@ -5,4 +5,4 @@ In this protocol we will use the high throughput sequencing data generated from 
 
 Below can be observed the complete overview of the bioinformatic ChIP-seq analysis described in this tutorial:
 
-![](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/blob/master/flowchart.pdf) 
+![](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/blob/master/flowchart.png)
