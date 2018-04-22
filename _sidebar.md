@@ -1,3 +1,3 @@
-[Home]
-[Introduction]
-[Quality control]
+Home
+Introduction
+Quality control
