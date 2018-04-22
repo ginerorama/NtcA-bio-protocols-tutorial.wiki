@@ -27,7 +27,7 @@ Command line to convert both N_ChIP.sam and N_Input.sam in N_ChIP_sorted.bam and
 
 >`:$ samtools sort  N_Input.bam > N_Input_sorted.bam`
 
->`:$ samtools view  N_ChIP.bam > N_ChIP_sorted.bam`
+>`:$ samtools sort  N_ChIP.bam > N_ChIP_sorted.bam`
 
 Finally, the index files can be generated using samtools index
 
