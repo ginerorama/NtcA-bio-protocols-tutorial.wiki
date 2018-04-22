@@ -4,38 +4,46 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 ### Genome index generation:
 
->_:$ bowtie2-build  path_to_genome_reference  genome_index_
+>`:$ bowtie2-build  path_to_genome_reference  genome_index`
 
 ### Arguments: 
-* _path_to_genome_reference:_ the system path to the file containing the reference genome downloaded from ncbi in fasta format. 
-* _Genome_index:_ The basename of the index files to write. (Name.1.bt2, Name.2.bt2, Name.3.bt2, Name.4.bt2, Name.rev.1.bt2, and Name.rev.2.bt2)
+* `path_to_genome_reference:` the system path to the file containing the reference genome downloaded from ncbi in fasta format. 
+* `Genome_index:` The basename of the index files to write. (Name.1.bt2, Name.2.bt2, Name.3.bt2, Name.4.bt2, Name.rev.1.bt2, and Name.rev.2.bt2)
 
 ### in our case:
 
->_:$ bowtie2-build  NC_000911.1.fasta  Synechocystis_
+>`:$ bowtie2-build  NC_000911.1.fasta  Synechocystis`
 
 					
 ### Genome alignment:
->_:$ Bowtie2  -x  basename_genome_index   -U  sequence_reads.fastQ  -S  alignment_file.sam_
+>`:$ Bowtie2  -x  basename_genome_index   -U  sequence_reads.fastQ  -S  alignment_file.sam`
 
 ### Arguments:
-* _-x basename_genome_index:_ The basename of the index for the reference genome. The basename is the name of any of the index files but not including the final 1.bt2 /. rev.1.bt2 / etc.
+* `-x basename_genome_index:` The basename of the index for the reference genome. The basename is the name of any of the index files but not including the final 1.bt2 /. rev.1.bt2 / etc.
 
-* _-U sequence_reads.fastQ:_ File containing the unpaired reads to be aligned.
+* `-U sequence_reads.fastQ:` File containing the unpaired reads to be aligned.
 
-* _-S alignment_file.sam:_  File to write and save SAM alignments to.
+* `-S alignment_file.sam:`  File to write and save SAM alignments.
 
 ### Line command to align the 4 ChIP-samples with bowtie2:
  
->_:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fastq  -S  N_ChIP.sam_
+>`:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fastq  -S  N_ChIP.sam`
 
 output:  
-`429422 reads; of these:´   
-  `429422 (100.00%) were unpaired; of these:`   
-    `146495 (34.11%) aligned 0 times`   
-    `275673 (64.20%) aligned exactly 1 time`   
-    `7254 (1.69%) aligned >1 times`   
-`65.89% overall alignment rate`   
+`429422 reads; of these:  `    
+  ` 429422 (100.00%) were unpaired; of these:  `   
+    ` 146495 (34.11%) aligned 0 times  `   
+    ` 275673 (64.20%) aligned exactly 1 time  `   
+    ` 7254 (1.69%) aligned >1 times  `   
+`65.89% overall alignment rate  `   
 
 
->_:$ Bowtie2  -x  Synechocystis  -U  N_Input.fastq  -S  N_Input.sam_
+>`:$ Bowtie2  -x  Synechocystis  -U  N_Input.fastq  -S  N_Input.sam  `  
+
+output:  
+`411502 reads; of these:  `   
+  ` 411502 (100.00%) were unpaired; of these:  `    
+    ` 71272 (17.32%) aligned 0 times  `    
+    ` 330834 (80.40%) aligned exactly 1 time  `     
+    ` 9396 (2.28%) aligned >1 times  `     
+`82.68% overall alignment rate  `   
