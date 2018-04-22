@@ -2,10 +2,11 @@
 
 ![](https://github.com/ginerorama/NtcA-bio-protocols-tutorial/blob/master/header-logo.png)  
 
-Welcome to the NtcA bio-protocols tutorial. Use this page to navigate your way through all exercises. This is the wiki version of a publicated tutorial bio-protocol journal. If you find the materials here or in that paper useful, please cite the following:
+Welcome to the NtcA bio-protocols tutorial. Use this page to navigate your way through all exercises. This is the wiki version of a publicated tutorial bio-protocol journal. If you find the materials here or in that paper useful, please cite the following articles:
 
-_Joaquín Giner-Lamia*, Miguel Hernández-Prieto, M.E. Futschik_. "ChIP-seq Experiment and Data Analysis in the Cyanobacterium Synechocystis sp. PCC 6803". 2018. bio-protocols*To whom correspondence should be addressed: jginer[AT]cnb.csic.es 
+_Joaquín Giner-Lamia*, Miguel Hernández-Prieto, M.E. Futschik_. "ChIP-seq Experiment and Data Analysis in the Cyanobacterium Synechocystis sp. PCC 6803". 2018. bio-protocols *To whom correspondence should be addressed: jginer[AT]cnb.csic.es 
 
+_Joaquin Giner-Lamia* et al.,_ Identification of the direct regulon of NtcA during early acclimation to nitrogen starvation in the cyanobacterium Synechocystis sp. PCC 6803. 2017.Nucleic Acids Res.*To whom correspondence should be addressed:jginer[AT]cnb.csic.es
 
 The data deposited in this project comes from a series of ChIP-seq experiments performed to the aims of analyse the regulon of NtcA in conditions of low and high avilability of nitrogen. The analysis of these data can be found at:
 
