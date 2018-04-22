@@ -16,4 +16,4 @@ Bam files are still large files and could demand high amount of memory the inspe
 >`:$ bamCoverage -b N_Input_sorted.bam -o N_Input.bw --normalizeUsingRPKM`			
 
 
->`:$ bamCoverage -b N_ChIP_sorted.bam -o N_ChIP.bw -normalizeUsingRPKM`
+>`:$ bamCoverage -b N_ChIP_sorted.bam -o N_ChIP.bw --normalizeUsingRPKM`
