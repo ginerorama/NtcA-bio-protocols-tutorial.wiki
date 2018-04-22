@@ -27,6 +27,15 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 ### Line command to align the 4 ChIP-samples with bowtie2:
  
->_:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fq  -S  N_ChIP.sam_
+>_:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fastq  -S  N_ChIP.sam_
 
->_:$ Bowtie2  -x  Synechocystis  -U  N_Input.fq  -S  N_Input.sam_
+output:  
+`429422 reads; of these:´   
+  `429422 (100.00%) were unpaired; of these:`   
+    `146495 (34.11%) aligned 0 times`   
+    `275673 (64.20%) aligned exactly 1 time`   
+    `7254 (1.69%) aligned >1 times`   
+`65.89% overall alignment rate`   
+
+
+>_:$ Bowtie2  -x  Synechocystis  -U  N_Input.fastq  -S  N_Input.sam_
