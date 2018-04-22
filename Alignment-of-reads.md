@@ -4,19 +4,19 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 ### Genome index generation:
 
->_:$ bowtie2-build path_to_genome_reference genome_index_
+>_:$ bowtie2-build  path_to_genome_reference  genome_index_
 
 ### Arguments: 
 * _path_to_genome_reference:_ the system path to the file containing the reference genome downloaded from ncbi in fasta format. 
 * _Genome_index:_ The basename of the index files to write. (Name.1.bt2, Name.2.bt2, Name.3.bt2, Name.4.bt2, Name.rev.1.bt2, and Name.rev.2.bt2)
 
-###in our case:
+### in our case:
 
->_:$ bowtie2-build NC_009911.1.fasta Synechocystis_
+>_:$ bowtie2-build  NC_009911.1.fasta  Synechocystis_
 
 					
 ### Genome alignment:
->_:$ Bowtie2 -x basename_genome_index  -U sequence_reads.fastQ -S alignment_file.sam_
+>_:$ Bowtie2  -x  basename_genome_index   -U  sequence_reads.fastQ  -S  alignment_file.sam_
 
 ### Arguments:
 * _-x basename_genome_index:_ The basename of the index for the reference genome. The basename is the name of any of the index files but not including the final 1.bt2 /. rev.1.bt2 / etc.
@@ -27,6 +27,6 @@ For each sample, mapping the fastq files containing the sequence reads to the re
 
 ### Line command to align the 4 ChIP-samples with bowtie2:
  
->_:$ Bowtie2 -x Synechocystis -U N_ChIP.fq -S N_ChIP.sam_
+>_:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fq  -S  N_ChIP.sam_
 
->_:$ Bowtie2 -x Synechocystis  -U N_Input.fq -S N_Input.sam_
+>_:$ Bowtie2  -x  Synechocystis  -U  N_Input.fq  -S  N_Input.sam_
