@@ -14,8 +14,8 @@ The data deposited in this project comes from a series of ChIP-seq experiments p
 
 ## Table of Contents
 
-1. [Introduction](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Introduction)    
-2. [Software and System Requirements](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Software)  
+1. [Introduction](https://github.com/ginerorama/NtcA-bio-protocols-tutorial/wiki/Introduction)    
+2. [Software and System Requirements](https://github.com/ginerorama/NtcA-bio-protocols-tutorial/wiki/Software-and-system-requirements)  
 3. [Quality Control](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Quality-control)    
 4. [SAM to BAM](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/SAM-to-BAM)  
 5. [BigWig Files](https://github.com/ginerorama/NtcA_bio-protocols_tutorial/wiki/Creating-BigWig-files)  
