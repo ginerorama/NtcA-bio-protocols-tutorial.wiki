@@ -11,4 +11,4 @@
 
 ### System requirements
 
-All software mentioned in this tutorial can be readily installed and run on Linux (Ubuntu version 14 or higher) and Mac computer (Mac OSX 10.6 or higher) with a minimum of 2 GB of RAM and 2 GHz dual core processor. To storage all files generated during a classical ChIP-seq analysis, depending of the number of experimental samples, a minimum of 25-50 GB of hard-drive space its necessary. However, to perform this tutorial only 1 GB of hard-drive its required.
+All software mentioned in this tutorial can be readily installed and run on computer with Linux (Ubuntu version 14 or higher) and Mac OS (Mac OSX 10.6 or higher) with a minimum of 2 GB of RAM and 2 GHz dual core processor for genomes of the size of those of Synechocystis (i.e. 3.6MB). To storage all files generated during the analysis, depending of the number of experimental samples, a minimum of 25-50 GB of hard-drive space its necessary. However, to perform this tutorial only 1 GB of hard-drive its required.
