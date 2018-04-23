@@ -16,7 +16,7 @@ The generic line command for transform a SAM file into a sorted BAM file:
 * `-alignment_file.bam:` name of the BAM file generated.    
 * `-alignment_file_sorted:` name of the final sorted BAM generated.    
 
-Command line to convert both N_ChIP.sam and N_Input.sam in N_ChIP_sorted.bam and N_Input_sorted.bam, respectively:  
+Thus, the command line to convert both N_ChIP.sam and N_Input.sam in N_ChIP_sorted.bam and N_Input_sorted.bam, respectively:  
 
 ### SAM to BAM:
 >`:$ samtools view -bS N_Input.sam > N_Input.bam`
