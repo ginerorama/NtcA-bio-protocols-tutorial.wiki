@@ -1,8 +1,8 @@
 # SAM to BAM.
 
-To analyze our alignment reads we need to transform the format of the SAM file obtained from Bowtie2. SAM format files are very large files and should be converted in Binary Alignment Map (.BAM) format, in order to work efficiently with the aligned reads. BAM format file is a light version of the SAM format file that contains the same information as in SAM format and is accepted by most programs to analyze the alignment data once it has been sorted and indexed.
-To convert SAM format into BAM format we will use Samtools program.
-Line command for transform a SAM file into a sorted BAM file: 
+To analyze our alignment reads we need to transform the format of the SAM file obtained from Bowtie2. SAM format files are very large files and should be converted in Binary Alignment Map (.BAM) format, in order to work efficiently with the aligned reads. BAM format file is a light version of the SAM format file that contains the same information as in SAM format and is accepted by most programs to analyze the alignment data once it has been sorted and indexed.    
+To convert SAM format into BAM format we will use Samtools program.   
+The generic line command for transform a SAM file into a sorted BAM file: 
 		
 >`:$ samtools view -bS alignment_file.sam > alignment_file.bam_`
 
