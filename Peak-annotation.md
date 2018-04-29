@@ -16,7 +16,7 @@ Thus, we are going to create a TxDb object using the Synechocystis GTF genomic [
 ### The following commands are executed in R:
 
 `#Creating a TxDb using makeTranscriptDbFromGFF function from GenomicFeatures`  
-`Library(GenomicFeatures`  
+`library(GenomicFeatures`  
 `setwd(path to tutorial files in your computer)`  
 `txdb <- makeTranscriptDbFromGFF(“NC_000911.gtf”, format=”gtf”)`  
 `genes <- genes(txdb)`  
