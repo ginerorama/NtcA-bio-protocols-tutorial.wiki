@@ -26,7 +26,7 @@ output files generated: `Synechocystis.1.bt2, Synechocystis.2.bt2. Synechocystis
 
 * `-S alignment_file.sam:`  File to write and save SAM alignments.
 
-### Line command to align the 4 ChIP-samples with bowtie2:
+### Line command to align the ChIP-samples with bowtie2:
  
 >`:$ Bowtie2  -x  Synechocystis  -U  N_ChIP.fastq  -S  N_ChIP.sam`
 
