@@ -4,7 +4,7 @@ To retrieve the nearest genes around the binding peaks obtained with MACS and an
 
 To install both GenomicFeatures and ChIPseeker we use next command line:
 
-`#Install GenomicFeatures and ChIPseeke`    
+`#Install GenomicFeatures and ChIPseeker`    
 `source("https://bioconductor.org/biocLite.R")`   
 `biocLite("GenomicFeatures")`   
 `biocLite("ChIPseeker")`   
